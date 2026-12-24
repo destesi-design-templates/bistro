@@ -1,0 +1,13 @@
+{
+  "id": "bistro",
+  "name": "Bistro",
+  "description": "A short tomato-red cover and the catalogue as a menu: rows with the name, the price and a photo, quick to order from a phone.",
+  "best_for": "Restaurants, bakeries and prepared food",
+  "backend": "commerce",
+  "es": {
+    "name": "Bistro",
+    "description": "Una portada corta en rojo tomate y el catálogo como una carta: filas con nombre, precio y foto, rápida para pedir desde el celular.",
+    "best_for": "Restaurantes, panaderías y comida preparada"
+  },
+  "hero_compact": false
+}
